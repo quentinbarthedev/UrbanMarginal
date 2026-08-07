@@ -1,3 +1,5 @@
+package Modèle;
+
 /**
  * Gestion des joueurs
  *
